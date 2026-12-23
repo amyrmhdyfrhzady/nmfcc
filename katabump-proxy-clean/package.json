@@ -1,0 +1,17 @@
+{
+  "name": "katabump-fixed-origin-reverse-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A fixed-origin HTTP/HTTPS and WebSocket reverse proxy for KataBump Node.js hosting.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "http-proxy": "1.18.1"
+  }
+}
